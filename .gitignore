@@ -1,0 +1,28 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets - do not upload
+data/raw/*
+data/processed/*
+
+# Model files
+models/*.pkl
+models/*.joblib
+
+# Environment variables
+.env
+.env.*
+
+# Editor files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
